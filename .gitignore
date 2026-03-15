@@ -1,0 +1,11 @@
+# Environment variables 
+.env 
+# Python cache files 
+__pycache__/ 
+*.pyc 
+# Mac/Windows system files 
+.DS_Store 
+Thumbs.db 
+# Virtual environments 
+venv/ 
+.venv/ 
